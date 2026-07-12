@@ -1,0 +1,23 @@
+{
+  "name": "playright-build-your-first-end-to-end-test",
+  "version": "1.0.0",
+  "description": "Build your first end-to-end test with Playwright\r https://learn.microsoft.com/en-us/training/modules/build-with-playwright/",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mon0theist/playright-build-your-first-end-to-end-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mon0theist/playright-build-your-first-end-to-end-test/issues"
+  },
+  "homepage": "https://github.com/mon0theist/playright-build-your-first-end-to-end-test#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
